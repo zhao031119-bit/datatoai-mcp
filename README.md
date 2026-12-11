@@ -65,12 +65,21 @@ Instead of dumping 285 raw OpenAPI tool schemas into `tools/list`, `https://data
 
 ## 25 Supported Platforms (China + Global)
 
-- **China Social, Creator & Commerce**: [Douyin / 抖音 (Xingtu 星图 · Shop)](https://datatoai.app/platforms/douyin) · [Xiaohongshu / 小红书 (Pugongying 蒲公英)](https://datatoai.app/platforms/xiaohongshu) · [Bilibili / 哔哩哔哩](https://datatoai.app/platforms/bilibili) · [Weibo / 微博](https://datatoai.app/platforms/weibo) · [Kuaishou / 快手](https://datatoai.app/platforms/kuaishou) · [Zhihu / 知乎](https://datatoai.app/platforms/zhihu) · [WeChat Channels / 微信视频号](https://datatoai.app/platforms/wechat_channels) · [Toutiao / 今日头条](https://datatoai.app/platforms/toutiao) · [Pipixia / 皮皮虾](https://datatoai.app/platforms/pipixia) · [Xigua / 西瓜视频](https://datatoai.app/platforms/xigua)
-- **Global Social, Video, Search & Ads**: [TikTok & TikTok Shop](https://datatoai.app/platforms/tiktok) · [YouTube](https://datatoai.app/platforms/youtube) · [X (Twitter)](https://datatoai.app/platforms/x) · [Reddit](https://datatoai.app/platforms/reddit) · [Instagram](https://datatoai.app/platforms/instagram) · [Threads](https://datatoai.app/platforms/threads) · [LinkedIn](https://datatoai.app/platforms/linkedin) · [Lemon8](https://datatoai.app/platforms/lemon8) · [Pinterest](https://datatoai.app/platforms/pinterest) · [ Sora](https://datatoai.app/platforms/sora)
+- **China Social, Creator & Commerce**: [Douyin / 抖音 (Xingtu 星图 · Shop)](https://datatoai.app/platforms/douyin) · [Xiaohongshu / 小红书 (Shop · Pugongying 蒲公英)](https://datatoai.app/platforms/xiaohongshu) · [Bilibili / 哔哩哔哩](https://datatoai.app/platforms/bilibili) · [Weibo / 微博](https://datatoai.app/platforms/weibo) · [Kuaishou / 快手](https://datatoai.app/platforms/kuaishou) · [Zhihu / 知乎](https://datatoai.app/platforms/zhihu) · [WeChat Channels / 微信视频号](https://datatoai.app/platforms/wechat_channels) · [WeChat Official Accounts / 公众号](https://datatoai.app/platforms/wechat_mp) · [WeChat Search / 搜一搜](https://datatoai.app/platforms/wechat) · [Toutiao / 今日头条](https://datatoai.app/platforms/toutiao) · [Pipixia / 皮皮虾](https://datatoai.app/platforms/pipixia) · [Ixigua / 西瓜视频](https://datatoai.app/platforms/ixigua)
+- **Global Social, Video, Search & Ads**: [TikTok & TikTok Shop](https://datatoai.app/platforms/tiktok) · [YouTube](https://datatoai.app/platforms/youtube) · [X (Twitter)](https://datatoai.app/platforms/x) · [Reddit](https://datatoai.app/platforms/reddit) · [Instagram](https://datatoai.app/platforms/instagram) · [Threads](https://datatoai.app/platforms/threads) · [LinkedIn](https://datatoai.app/platforms/linkedin) · [Facebook](https://datatoai.app/platforms/facebook) · [Meta Ad Library](https://datatoai.app/platforms/meta) · [Google & Ads](https://datatoai.app/platforms/google) · [Telegram](https://datatoai.app/platforms/telegram) · [Lemon8](https://datatoai.app/platforms/lemon8) · [Pinterest](https://datatoai.app/platforms/pinterest)
 
 ---
 
-##中文简介（Data to AI 远程 MCP 与统一数据 API）
+## Featured Benchmarks & Scraping Guides
+
+- **[Data to AI vs DataXAPI (2026 In-Depth Benchmark)](https://datatoai.app/guides/data-to-ai-vs-dataxapi)** · [Blog Post](https://datatoai.app/blog/data-to-ai-vs-dataxapi) ([中文版](https://datatoai.app/zh/blog/data-to-ai-vs-dataxapi))
+- **[Best Risk-Free Xiaohongshu (RedNote) Scraper API — Notes, Shop Products & Pugongying](https://datatoai.app/zh/guides/best-xiaohongshu-scraper-api)** · [RedNote Shop Product Detail API (`xiaohongshu.shop.products.get`)](https://datatoai.app/zh/catalog/xiaohongshu.shop.products.get)
+- **[Best Risk-Free Douyin Scraper API — Comments, Douyin Shop & Xingtu Rates](https://datatoai.app/zh/guides/best-douyin-scraper-api)**
+- **[7-Way Social Data API Comparison Matrix](https://datatoai.app/compare)**
+
+---
+
+## 中文简介（Data to AI 远程 MCP 与统一数据 API）
 
 **Data to AI**（[https://datatoai.app/zh](https://datatoai.app/zh)）提供一把 `sk_` 密钥直连国内外 **25 大平台、285 个实时公开数据接口**（内容、评论、账号、实时热榜、星图/蒲公英达人报价、广告库与带货商品）。
 
