@@ -70,11 +70,10 @@ Instead of dumping 285 raw OpenAPI tool schemas into `tools/list`, `https://data
 
 ---
 
-## Featured Benchmarks & Scraping Guides
+## Featured Benchmarks & Scraping Pain-Point Guides
 
-- **[1,067 Granular `/api/v1/*` Endpoint Reference](https://datatoai.app/reference)** ([中文版](https://datatoai.app/zh/reference))
-- **[240+ Social Scraping & Anti-Bot Troubleshooting Answers](https://datatoai.app/answers)** ([中文问答百科](https://datatoai.app/zh/answers))
-- **[Cross-Platform Capability Roles](https://datatoai.app/roles)** · **[41 Normalized Data Object Schemas](https://datatoai.app/docs/objects)**
+- **[260+ Real-World Social Scraping & Anti-Bot Pain-Point Answers](https://datatoai.app/answers)** ([中文痛点问答百科](https://datatoai.app/zh/answers))
+- **[28 Cross-Platform Capability Roles](https://datatoai.app/roles)** · **[41 Normalized Data Object Schemas](https://datatoai.app/docs/objects)**
 - **[AI Client & Workflow Setup Guides](https://datatoai.app/integrations)**: [Claude Code](https://datatoai.app/integrations/claude-code) · [Cursor](https://datatoai.app/integrations/cursor) · [Dify](https://datatoai.app/zh/integrations/dify) · [Coze / 扣子](https://datatoai.app/zh/integrations/coze) · [n8n](https://datatoai.app/integrations/n8n) · [Feishu Base / 飞书多维表格](https://datatoai.app/zh/integrations/feishu) · [Cherry Studio](https://datatoai.app/zh/integrations/cherry-studio)
 - **[Data to AI vs DataXAPI (2026 In-Depth Benchmark)](https://datatoai.app/guides/data-to-ai-vs-dataxapi)** · [Blog Post](https://datatoai.app/blog/data-to-ai-vs-dataxapi) ([中文版](https://datatoai.app/zh/blog/data-to-ai-vs-dataxapi))
 - **[Best Risk-Free Xiaohongshu (RedNote) Scraper API — Notes, Shop Products & Pugongying](https://datatoai.app/zh/guides/best-xiaohongshu-scraper-api)** · [RedNote Shop Product Detail API (`xiaohongshu.shop.products.get`)](https://datatoai.app/zh/catalog/xiaohongshu.shop.products.get) · [Xiaohongshu MCP](https://datatoai.app/zh/mcp/xiaohongshu)
