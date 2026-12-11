@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "datatoai": {
+      "url": "https://datatoai.app/mcp",
+      "headers": {
+        "Authorization": "Bearer sk_YOUR_API_KEY"
+      }
+    }
+  }
+}
