@@ -1,0 +1,75 @@
+{
+  "name": "datatoai-mcp",
+  "version": "1.1.0",
+  "description": "Data to AI (datatoai.app) — Zero-cookie Social & Commerce MCP Server (Stdio + Streamable HTTP) & JS/TS SDK across 25 China + Global platforms (Xiaohongshu/RedNote, Douyin, WeChat, Bilibili, TikTok Shop, YouTube, X, Reddit).",
+  "license": "MIT",
+  "type": "module",
+  "mcpName": "io.github.zhao031119-bit/datatoai-mcp",
+  "homepage": "https://datatoai.app/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhao031119-bit/datatoai-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zhao031119-bit/datatoai-mcp/issues",
+    "email": "support@datatoai.app"
+  },
+  "author": {
+    "name": "Data to AI",
+    "email": "support@datatoai.app",
+    "url": "https://datatoai.app"
+  },
+  "bin": {
+    "datatoai-mcp": "./bin/datatoai-mcp.mjs"
+  },
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE",
+    "SKILL.md",
+    "mcp.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/datatoai-mcp.mjs",
+    "test": "node ./bin/datatoai-mcp.mjs --self-test"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "datatoai",
+    "xiaohongshu",
+    "rednote",
+    "douyin",
+    "tiktok",
+    "tiktok-shop",
+    "bilibili",
+    "wechat",
+    "weibo",
+    "zhihu",
+    "youtube",
+    "reddit",
+    "twitter",
+    "instagram",
+    "social-media-api",
+    "ai-agents",
+    "claude-code",
+    "cursor",
+    "dify",
+    "n8n"
+  ]
+}

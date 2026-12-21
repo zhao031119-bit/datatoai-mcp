@@ -1,0 +1,14 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      apiKey:
+        type: string
+        description: Optional Data to AI API key starting with sk_ (get $0.10 free credit at https://datatoai.app/sign-up). Discovery tools find/describe work without a key.
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/datatoai-mcp.mjs'],
+      env: config && config.apiKey ? { DATATOAI_API_KEY: config.apiKey } : {}
+    })

@@ -2,8 +2,10 @@
 
 [English](./README.md) · [简体中文文档](./README.zh-CN.md) · [Live Playground](https://datatoai.app/playground) · [LobeHub MCP Directory](https://lobehub.com/mcp/zhao031119-bit-datatoai-mcp)
 
-[![MCP Streamable HTTP](https://img.shields.io/badge/MCP-Streamable_HTTP-0d9488)](https://datatoai.app/mcp)
-[![LobeHub MCP](https://img.shields.io/badge/LobeHub-datatoai--mcp-111827)](https://lobehub.com/mcp/zhao031119-bit-datatoai-mcp)
+[![MCP Badge](https://lobehub.com/badge/mcp/zhao031119-bit-datatoai-mcp)](https://lobehub.com/mcp/zhao031119-bit-datatoai-mcp)
+[![MCP Streamable HTTP](https://img.shields.io/badge/MCP-Streamable_HTTP_%2B_Stdio-0d9488)](https://datatoai.app/mcp)
+[![npm package](https://img.shields.io/badge/npm-datatoai--mcp-cb3837)](https://www.npmjs.com/package/datatoai-mcp)
+[![PyPI package](https://img.shields.io/badge/PyPI-datatoai-3775a9)](https://pypi.org/project/datatoai/)
 [![Platforms](https://img.shields.io/badge/Platforms-25_China_%2B_Global-0f172a)](https://datatoai.app/platforms)
 [![Endpoints](https://img.shields.io/badge/Endpoints-285_Unified_APIs-2563eb)](https://datatoai.app/catalog)
 [![Free Skills](https://img.shields.io/badge/Free_AI_Skills-18_Workflows-7c3aed)](https://datatoai.app/skills)
@@ -36,6 +38,8 @@ claude mcp add --transport http datatoai https://datatoai.app/mcp \
 ```
 
 ### 2. Cursor / Windsurf / Cherry Studio / Cline / Trae (`mcp.json`)
+
+**Option A — Zero-Install Remote Streamable HTTP (Recommended):**
 ```json
 {
   "mcpServers": {
@@ -49,12 +53,52 @@ claude mcp add --transport http datatoai https://datatoai.app/mcp \
 }
 ```
 
-### 3. Autonomous 1-Prompt Agent Onboarding (Claude Code / Codex / Cursor)
+**Option B — Local Stdio via `npx` (Node.js) or `uvx` (Python):**
+```json
+{
+  "mcpServers": {
+    "datatoai": {
+      "command": "npx",
+      "args": ["-y", "datatoai-mcp"],
+      "env": {
+        "DATATOAI_API_KEY": "sk_YOUR_API_KEY"
+      }
+    }
+  }
+}
+```
+
+### 3. Python (`datatoai`) & JavaScript/TypeScript (`datatoai-mcp`) SDKs
+
+```bash
+# Python SDK & CLI (Zero third-party dependencies)
+pip install datatoai
+
+# Node.js / TypeScript SDK & Stdio MCP CLI
+npm install datatoai-mcp
+```
+
+```python
+from datatoai import DataToAI
+
+client = DataToAI(api_key="sk_YOUR_API_KEY")
+quote = client.quote("xiaohongshu.notes.search", {"keyword": "防晒霜测评"})  # Free ($0.00)
+notes = client.query("xiaohongshu.notes.search", {"keyword": "防晒霜测评"}, max_charge="0.01")
+```
+
+```ts
+import { DataToAI } from "datatoai-mcp";
+
+const client = new DataToAI({ apiKey: "sk_YOUR_API_KEY" });
+const notes = await client.query("xiaohongshu.notes.search", { keyword: "防晒霜测评" }, { maxCharge: "0.01" });
+```
+
+### 4. Autonomous 1-Prompt Agent Onboarding (Claude Code / Codex / Cursor)
 ```text
 Read https://datatoai.app/agents.md and connect Data to AI's remote MCP server (https://datatoai.app/mcp) plus all 18 social & commerce research Skills.
 ```
 
-### 4. Direct Unified REST API (`curl` / Python / Node.js / Dify / n8n)
+### 5. Direct Unified REST API (`curl` / Python / Node.js / Dify / n8n)
 ```bash
 curl -X POST https://datatoai.app/v1/query \
   -H "Authorization: Bearer sk_YOUR_API_KEY" \

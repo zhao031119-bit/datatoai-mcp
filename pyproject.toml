@@ -1,0 +1,75 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "datatoai"
+version = "1.1.0"
+description = "Data to AI (datatoai.app) — Zero-cookie Social & Commerce Data API SDK + MCP Server across 25 China & Global platforms (Xiaohongshu/RedNote, Douyin, WeChat, Bilibili, TikTok Shop, YouTube, X, Reddit)."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Data to AI", email = "support@datatoai.app" }
+]
+keywords = [
+  "mcp",
+  "mcp-server",
+  "datatoai",
+  "xiaohongshu",
+  "rednote",
+  "douyin",
+  "tiktok",
+  "tiktok-shop",
+  "bilibili",
+  "wechat",
+  "weibo",
+  "zhihu",
+  "youtube",
+  "reddit",
+  "social-media-api",
+  "ai-agents",
+  "claude",
+  "cursor",
+  "dify",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://datatoai.app"
+"MCP Server" = "https://datatoai.app/mcp"
+Documentation = "https://datatoai.app/agents.md"
+Playground = "https://datatoai.app/playground"
+Repository = "https://github.com/zhao031119-bit/datatoai-mcp"
+"LobeHub Directory" = "https://lobehub.com/mcp/zhao031119-bit-datatoai-mcp"
+
+[project.scripts]
+datatoai = "datatoai.cli:main"
+datatoai-mcp = "datatoai.mcp_server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["python/datatoai"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "python/datatoai/**",
+  "README.md",
+  "README.zh-CN.md",
+  "LICENSE",
+  "SKILL.md",
+  "pyproject.toml",
+]

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.zhao031119-bit/datatoai-mcp",
+  "description": "Zero-cookie social & commerce MCP across 25 China + global platforms (285 APIs, 18 free AI Skills).",
+  "repository": {
+    "url": "https://github.com/zhao031119-bit/datatoai-mcp",
+    "source": "github"
+  },
+  "version": "1.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://datatoai.app/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "datatoai-mcp",
+      "version": "1.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "DATATOAI_API_KEY",
+          "description": "Data to AI API key starting with sk_ (https://datatoai.app/settings/apikeys)",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    },
+    {
+      "registryType": "pypi",
+      "identifier": "datatoai",
+      "version": "1.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "DATATOAI_API_KEY",
+          "description": "Data to AI API key starting with sk_ (https://datatoai.app/settings/apikeys)",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
