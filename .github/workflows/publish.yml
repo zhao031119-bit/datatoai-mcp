@@ -19,9 +19,20 @@ jobs:
           node-version: "20"
           registry-url: "https://registry.npmjs.org"
       - run: npm test
-      - run: npm publish --provenance --access public
+      - name: Publish to npm if NPM_TOKEN is configured
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          if [ -z "$NODE_AUTH_TOKEN" ]; then
+            echo "NPM_TOKEN not set yet; skipping npm publish."
+            exit 0
+          fi
+          PKG_VER=$(node -p "require('./package.json').version")
+          if npm view "datatoai-mcp@$PKG_VER" version >/dev/null 2>&1; then
+            echo "datatoai-mcp@$PKG_VER already published on npm; skipping."
+            exit 0
+          fi
+          npm publish --provenance --access public
 
   publish-pypi:
     name: Publish datatoai to PyPI
@@ -33,6 +44,18 @@ jobs:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
       - run: uv build
-      - uses: pypa/gh-action-pypi-publish@release/v1
+      - name: Check PYPI_API_TOKEN
+        id: check_pypi
+        env:
+          PYPI_TOKEN: ${{ secrets.PYPI_API_TOKEN }}
+        run: |
+          if [ -n "$PYPI_TOKEN" ]; then
+            echo "has_token=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_token=false" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.check_pypi.outputs.has_token == 'true'
+        uses: pypa/gh-action-pypi-publish@release/v1
         with:
           password: ${{ secrets.PYPI_API_TOKEN }}
+          skip-existing: true
